@@ -1,0 +1,7 @@
+:root {
+  --color-primary-400: #306768;
+  --color-shades-white: #fdfbf8;
+  /* fonts */
+  --font-playfair-display: "Playfair Display", serif;
+  --font-open-sans: "Open Sans", sans-serif;
+}
